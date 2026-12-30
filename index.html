@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Trang luyện đọc riêng tư</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/lock.css">
+</head>
+<body>
+<div id="app"><form id="gate" class="gate">
+<h1>Trang luyện đọc riêng tư</h1>
+<p>Nội dung đã được mã hoá. Nhập mật khẩu của trang này để mở.</p>
+<label for="pw">Mật khẩu</label>
+<input id="pw" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required>
+<label class="ck"><input id="keep" type="checkbox"> Nhớ trên thiết bị này</label>
+<button class="btn pri" id="go">Mở khoá</button>
+<p id="msg" role="alert"></p>
+<p class="fine">Trang cá nhân, không thuộc hay liên kết với tổ chức khảo thí nào.</p>
+</form></div>
+<div id="layer"></div>
+<div id="live" class="sr" aria-live="polite"></div>
+<script src="js/lock.js"></script>
+</body>
+</html>
